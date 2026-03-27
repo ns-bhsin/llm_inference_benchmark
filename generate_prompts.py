@@ -17,7 +17,7 @@ SEED = 42
 OUTPUT = "bench_prompts.json"
 
 N_WARMUP_PER_BIN = 34   # ~100 total warmup (34*3=102)
-N_TEST_PER_BIN = 167     # ~500 total test (167*3=501)
+N_TEST_PER_BIN = 800     # ~2400 total test (800*3=2400)
 
 
 def main():
